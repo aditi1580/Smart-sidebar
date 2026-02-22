@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+    <aside class="sidebar">
+        <header>
+           <ion-icon name="videocam"></ion-icon> PUNCH
+        </header>
+        <ul>
+            <li>
+                <input type="radio" id="dashboard" name="sidebar"/>
+                <label for="dashboard">
+                   <ion-icon name="grid-outline"></ion-icon>
+                    <p>Dashboard</p>
+                </label>
+            </li>
+
+                <li>
+                <input type="radio" id="create" name="sidebar" />
+          <label for="create">
+       <ion-icon name="document-text-outline"></ion-icon>
+            <p>Create</p>
+            <ion-icon name="chevron-down-outline"></ion-icon>
+          </label>
+          <div class="sub-menu">
+            <ul>
+              <li>
+                <button type="button">Article</button>
+              </li>
+              <li>
+                <button type="button">Document</button>
+              </li>
+              <li>
+                <button type="button">Slides</button>
+              </li>
+            </ul>
+          </div>
+              </li>
+
+
+                <li>
+                    <input type="radio" id="account" name="sidebar"/>
+                    <label for="account">
+                      <ion-icon name="lock-closed-outline"></ion-icon>
+                        <p>Account</p>
+                          <ion-icon name="chevron-down-outline"></ion-icon>
+                    </label>
+                    <div class="sub-menu">
+                        <ul>
+                            <li>
+                                <button type="button">Admin</button>
+                            </li>
+                            <li>
+                                <button type="button">Display</button>
+                            </li>
+                            <li>
+                                <button type="button">Appearance</button>
+                            </li>
+                            <li>
+                                <button type="button">Preferences</button>
+                </li>
+                        </ul>
+                    </div>
+                </li>
+
+                <li>
+                    <input type="radio" id="profile" name="sidebar"/>
+                    <label for="profile">
+                    <ion-icon name="person-outline"></ion-icon>
+                        <p>Profile</p>
+                          <ion-icon name="chevron-down-outline"></ion-icon>
+                    </label>
+                    <div class="sub-menu">
+                        <ul>
+                            <li>
+                                <button type="button">Avatar</button>
+                            </li>
+                            <li>
+                                <button type="button">Theme</button>
+                            </li>
+                        </ul>
+                    </div>
+                </li>
+
+                 <li>
+                <input type="radio" id="notif" name="sidebar"/>
+                <label for="notif">
+                  <ion-icon name="notifications-outline"></ion-icon>
+                    <p>Notifications</p>
+                </label>
+            </li>
+
+             <li>
+                <input type="radio" id="favourites" name="sidebar"/>
+                <label for="favourites">
+                  <ion-icon name="heart-outline"></ion-icon>
+                    <p>Favourites</p>
+                </label>
+            </li>
+             <li>
+                <input type="radio" id="product" name="sidebar"/>
+                <label for="product">
+                <ion-icon name="cart-outline"></ion-icon>
+                    <p>Products</p>
+                </label>
+            </li>
+             <li>
+                <input type="radio" id="setting" name="sidebar"/>
+                <label for="setting">
+                   <ion-icon name="settings-outline"></ion-icon>
+                    <p>Settings</p>
+                </label>
+            </li>
+
+        </ul>
+              
+    </aside>
+    
+</body>
+</html>

@@ -1,0 +1,149 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #ffffff 30%, #ffe8d6 100%);
+    font-family: "Euclid Circular A", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+.sidebar {
+    position: relative;
+    width: 300px;
+    padding: 20px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(30px);
+    -webkit-backdrop-filter: blur(30px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow:0 20px 50px rgba(255, 140, 0, 0.15), inset 0 0 40px rgba(255, 255, 255, 0.4);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.sidebar ul{
+    list-style: none;
+    padding: 16px 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.sidebar header {
+    height: 72px;
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    font-weight: 600;
+    color: #ff6a00;
+    border-bottom: 1px solid rgba(255, 140, 0, 0.2);
+}
+.sidebar input {
+    display: none;
+}
+.sidebar label {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    height: 50px;
+    padding: 0 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 15px;
+    color: #333;
+    transition: all 0.3s ease;
+}
+.sidebar label p {
+    flex: 1;
+    margin: 0;
+}
+.sidebar ion-icon {
+    font-size: 20px;
+    transition: all 0.3s ease;
+}
+.sidebar label:hover ion-icon {
+    transform: scale(1.2) rotate(5deg);
+    color: #ff6a00;
+ filter: drop-shadow(0 0 6px rgba(255, 106, 0, 0.6));
+}
+.sidebar label:hover {
+    background: rgba(255, 140, 0, 0.15);
+    transform: translateX(6px);
+}
+.sidebar input:checked + label {
+    background: linear-gradient(90deg, #ff6a00, #ff8c00);
+    color: white;
+    box-shadow: 0 6px 18px rgba(255, 106, 0, 0.4);
+}
+.sidebar input:checked + label ion-icon {
+    color: white;
+}
+.sidebar input:checked + label ion-icon:last-child {
+    transform: rotate(180deg);
+}
+.sub-menu {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease, opacity 0.3s ease;
+    opacity: 0;
+}
+.sidebar input:checked + label + .sub-menu {
+    max-height: 500px; 
+    opacity: 1;
+}
+.sub-menu ul {
+    list-style: none;
+    padding: 5px 0;
+    margin: 0;
+}
+.sub-menu button {
+    width: 100%;
+    padding: 8px 0 8px 52px;
+    border: none;
+    background: transparent;
+    text-align: left;
+    cursor: pointer;
+    font-size: 14px;
+    color: #555;
+    position: relative;
+    transition: all 0.3s ease;
+}
+.sub-menu button::before {
+    content: "";
+    position: absolute;
+    left: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #ff8c00;
+}
+.sub-menu button:hover {
+    color: #ff6a00;
+    transform: translateX(8px);
+}
+
+
+
+@keyframes float {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+
+
+
+
+
+
+
+
